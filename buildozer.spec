@@ -14,7 +14,7 @@ requirements = python3==3.10.5,hostpython3==3.10.5,kivy==2.3.1,kivymd==1.2.0,pil
 orientation = portrait
 fullscreen = 0
 
-icon.filename = %(source.dir)s/calcu.png
+icon.filename = %(source.dir)s/Codequiz.png
 
 android.api = 33
 android.minapi = 26
