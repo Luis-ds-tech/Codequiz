@@ -1,7 +1,7 @@
 [app]
 
-title = Calculadora
-package.name = calculadora
+title = CodeQuiz
+package.name = codequiz
 package.domain = org.luisdstech
 
 source.dir = .
@@ -9,12 +9,12 @@ source.include_exts = py,png,jpg,jpeg,kv,atlas,ttf,json
 
 version = 0.1.0
 
-requirements = python3==3.10.5,hostpython3==3.10.5,kivy==2.3.1,kivymd==1.2.0,pillow,materialyoucolor
+requirements = python3==3.10.5,hostpython3==3.10.5,kivy==2.3.1,certifi,urllib3,idna,charset-normalizer
 
 orientation = portrait
 fullscreen = 0
 
-icon.filename = %(source.dir)s/Codequiz.png
+icon.filename = %(source.dir)s/assets/img/inicio_codequiz.jpeg
 
 android.api = 33
 android.minapi = 26
